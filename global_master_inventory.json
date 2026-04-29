@@ -1,0 +1,930 @@
+{
+    "scan_metadata": {
+        "timestamp": "2026-04-29T11:46:34.907817",
+        "profile_engineer": "engineer",
+        "profile_billing": "billing",
+        "active_regions": [
+            "eu-west-1"
+        ]
+    },
+    "billing_summary": [
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EBS:VolumeUsage.gp2",
+            "cost": 168.2887253796
+        },
+        {
+            "service": "Amazon Elastic Load Balancing",
+            "usage_type": "EU-LoadBalancerUsage",
+            "cost": 165.905712
+        },
+        {
+            "service": "Amazon Virtual Private Cloud",
+            "usage_type": "EU-PublicIPv4:InUseAddress",
+            "cost": 117.7901220802
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-ESInstance:m3.medium",
+            "cost": 56.50889
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EBS:SnapshotUsage",
+            "cost": 56.1332045301
+        },
+        {
+            "service": "Amazon Lightsail",
+            "usage_type": "EU-BundleUsage:8GB",
+            "cost": 32.4404919
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EBS:VolumeUsage.gp3",
+            "cost": 26.6596000146
+        },
+        {
+            "service": "Amazon Elastic File System",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 21.1953475868
+        },
+        {
+            "service": "Amazon Virtual Private Cloud",
+            "usage_type": "EU-PublicIPv4:IdleAddress",
+            "cost": 19.185255386
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 14.6861243687
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EUC1-AWS-Out-Bytes",
+            "cost": 12.4602623457
+        },
+        {
+            "service": "Amazon Elastic Load Balancing",
+            "usage_type": "EU-LoadBalancerUsage",
+            "cost": 12.047616
+        },
+        {
+            "service": "Amazon Relational Database Service",
+            "usage_type": "EU-RDS:ChargedBackupUsage",
+            "cost": 11.9882458534
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EBS:VolumeUsage.gp2",
+            "cost": 11.8984516224
+        },
+        {
+            "service": "Amazon Route 53",
+            "usage_type": "HostedZone",
+            "cost": 8.632
+        },
+        {
+            "service": "Amazon Virtual Private Cloud",
+            "usage_type": "EU-PublicIPv4:InUseAddress",
+            "cost": 8.5656
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EUC1-AWS-Out-Bytes",
+            "cost": 8.0261406355
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-OpenSearchExtendedSupport",
+            "cost": 7.900272
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-ES:GP2-Storage",
+            "cost": 5.6767964323
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "DashboardsUsageHour-Basic",
+            "cost": 4.4128333546
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-ESInstance:m3.medium",
+            "cost": 4.10352
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EBS:SnapshotUsage",
+            "cost": 4.0228232104
+        },
+        {
+            "service": "Amazon DynamoDB",
+            "usage_type": "EU-WriteCapacityUnit-Hrs",
+            "cost": 3.9836265
+        },
+        {
+            "service": "AWS WAF",
+            "usage_type": "EU-RuleV2",
+            "cost": 3.8099305629
+        },
+        {
+            "service": "AWS WAF",
+            "usage_type": "EU-WebACLV2",
+            "cost": 3.8099305629
+        },
+        {
+            "service": "Amazon Lightsail",
+            "usage_type": "EU-BundleUsage:0.5GB",
+            "cost": 3.6867936
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "EU-TimedStorage-GDA-ByteHrs",
+            "cost": 3.6247289535
+        },
+        {
+            "service": "Amazon Elastic Compute Cloud - Compute",
+            "usage_type": "EU-BoxUsage:m5.large",
+            "cost": 3.5524
+        },
+        {
+            "service": "Amazon Lightsail",
+            "usage_type": "EU-BundleUsage:8GB",
+            "cost": 2.3557392
+        },
+        {
+            "service": "Amazon EC2 Container Registry (ECR)",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 1.8893598977
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-EBS:VolumeUsage.gp3",
+            "cost": 1.8849032256
+        },
+        {
+            "service": "Amazon Elastic Compute Cloud - Compute",
+            "usage_type": "EU-BoxUsage:t2.medium",
+            "cost": 1.743
+        },
+        {
+            "service": "AWS WAF",
+            "usage_type": "EU-RequestV2-Tier1",
+            "cost": 1.624865934
+        },
+        {
+            "service": "Amazon Elastic Compute Cloud - Compute",
+            "usage_type": "EU-DataTransfer-Out-Bytes",
+            "cost": 1.5971175986
+        },
+        {
+            "service": "Amazon Elastic File System",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 1.4894978544
+        },
+        {
+            "service": "Amazon Virtual Private Cloud",
+            "usage_type": "EU-PublicIPv4:IdleAddress",
+            "cost": 1.3944
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "EU-CW:AlarmMonitorUsage",
+            "cost": 1.3734770834
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "EU-PaidEventsAnalyzed",
+            "cost": 1.155448976
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "USE1-PaidEventsAnalyzed",
+            "cost": 1.13866704
+        },
+        {
+            "service": "Amazon Elastic Load Balancing",
+            "usage_type": "EU-DataTransfer-Out-Bytes",
+            "cost": 1.1003262146
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 1.0527414516
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "TimedStorage-ByteHrs",
+            "cost": 0.9647956656
+        },
+        {
+            "service": "Amazon Elastic Compute Cloud - Compute",
+            "usage_type": "EU-BoxUsage:t3.small",
+            "cost": 0.9462
+        },
+        {
+            "service": "Amazon Relational Database Service",
+            "usage_type": "EU-RDS:ChargedBackupUsage",
+            "cost": 0.8701146186
+        },
+        {
+            "service": "Amazon Elastic Compute Cloud - Compute",
+            "usage_type": "EU-BoxUsage:t3.medium",
+            "cost": 0.832656
+        },
+        {
+            "service": "Amazon DynamoDB",
+            "usage_type": "EU-ReadCapacityUnit-Hrs",
+            "cost": 0.7967253
+        },
+        {
+            "service": "AWS Key Management Service",
+            "usage_type": "eu-west-1-KMS-Keys",
+            "cost": 0.760833348
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "EU-CW:Requests",
+            "cost": 0.6887174
+        },
+        {
+            "service": "Amazon Route 53",
+            "usage_type": "DNS-Queries",
+            "cost": 0.674043166
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APN3-PaidEventsAnalyzed",
+            "cost": 0.5820209
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APN1-PaidEventsAnalyzed",
+            "cost": 0.5807293536
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-OpenSearchExtendedSupport",
+            "cost": 0.573696
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "EUC1-PaidEventsAnalyzed",
+            "cost": 0.551475738
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "CAN1-PaidEventsAnalyzed",
+            "cost": 0.543939006
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APS1-PaidEventsAnalyzed",
+            "cost": 0.543488482
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "EU-PaidEventsAnalyzed-Bytes",
+            "cost": 0.5296596797
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APS3-PaidEventsAnalyzed",
+            "cost": 0.519562736
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "USW1-PaidEventsAnalyzed",
+            "cost": 0.518368532
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "USW2-PaidEventsAnalyzed",
+            "cost": 0.47610128
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-ES:GP2-Storage",
+            "cost": 0.3989354736
+        },
+        {
+            "service": "Tax",
+            "usage_type": "DashboardsUsageHour-Basic",
+            "cost": 0.39
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-RuleV2",
+            "cost": 0.34
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-WebACLV2",
+            "cost": 0.34
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "DashboardsUsageHour-Basic",
+            "cost": 0.3212903184
+        },
+        {
+            "service": "AWS Secrets Manager",
+            "usage_type": "EU-AWSSecretsManager-Secrets",
+            "cost": 0.3047945032
+        },
+        {
+            "service": "Amazon DynamoDB",
+            "usage_type": "EU-WriteCapacityUnit-Hrs",
+            "cost": 0.292824
+        },
+        {
+            "service": "AWS WAF",
+            "usage_type": "EU-RuleV2",
+            "cost": 0.267741936
+        },
+        {
+            "service": "AWS WAF",
+            "usage_type": "EU-WebACLV2",
+            "cost": 0.2677419312
+        },
+        {
+            "service": "Amazon Lightsail",
+            "usage_type": "EU-BundleUsage:0.5GB",
+            "cost": 0.2677248
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "EU-TimedStorage-GDA-ByteHrs",
+            "cost": 0.259837201
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 0.207472552
+        },
+        {
+            "service": "Amazon Elastic Load Balancing",
+            "usage_type": "EU-DataTransfer-Out-Bytes",
+            "cost": 0.1930118754
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "EU-DataTransfer-Out-Bytes",
+            "cost": 0.1752715874
+        },
+        {
+            "service": "Amazon Elastic Load Balancing",
+            "usage_type": "EU-LCUUsage",
+            "cost": 0.174423995
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-RequestV2-Tier1",
+            "cost": 0.14
+        },
+        {
+            "service": "AWS Cost Explorer",
+            "usage_type": "USE1-APIRequest",
+            "cost": 0.1328
+        },
+        {
+            "service": "Amazon EC2 Container Registry (ECR)",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 0.1327742928
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-CW:AlarmMonitorUsage",
+            "cost": 0.12
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "EU-PaidEventsAnalyzed",
+            "cost": 0.115388592
+        },
+        {
+            "service": "AWS WAF",
+            "usage_type": "EU-RequestV2-Tier1",
+            "cost": 0.102873852
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-PaidEventsAnalyzed",
+            "cost": 0.1
+        },
+        {
+            "service": "Tax",
+            "usage_type": "USE1-PaidEventsAnalyzed",
+            "cost": 0.1
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "EU-CW:AlarmMonitorUsage",
+            "cost": 0.096387096
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "USE1-PaidEventsAnalyzed",
+            "cost": 0.09172496
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-USE2-AWS-Out-Bytes",
+            "cost": 0.0800658994
+        },
+        {
+            "service": "Tax",
+            "usage_type": "eu-west-1-KMS-Keys",
+            "cost": 0.07
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "TimedStorage-ByteHrs",
+            "cost": 0.0691609798
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EUC1-EBS:SnapshotUsage",
+            "cost": 0.0683156666
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "CW:Requests",
+            "cost": 0.067479
+        },
+        {
+            "service": "Amazon Elastic Compute Cloud - Compute",
+            "usage_type": "EU-DataTransfer-Out-Bytes",
+            "cost": 0.0664777475
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "EU-Requests-Tier1",
+            "cost": 0.0630551
+        },
+        {
+            "service": "Amazon Route 53",
+            "usage_type": "DNS-Queries",
+            "cost": 0.062409028
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-CW:Requests",
+            "cost": 0.06
+        },
+        {
+            "service": "Amazon DynamoDB",
+            "usage_type": "EU-ReadCapacityUnit-Hrs",
+            "cost": 0.0585648
+        },
+        {
+            "service": "AWS Key Management Service",
+            "usage_type": "eu-west-1-KMS-Keys",
+            "cost": 0.0535483872
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "EU-CW:Requests",
+            "cost": 0.0502648
+        },
+        {
+            "service": "Tax",
+            "usage_type": "APN1-PaidEventsAnalyzed",
+            "cost": 0.05
+        },
+        {
+            "service": "Tax",
+            "usage_type": "APN3-PaidEventsAnalyzed",
+            "cost": 0.05
+        },
+        {
+            "service": "Tax",
+            "usage_type": "APS1-PaidEventsAnalyzed",
+            "cost": 0.05
+        },
+        {
+            "service": "Tax",
+            "usage_type": "APS3-PaidEventsAnalyzed",
+            "cost": 0.05
+        },
+        {
+            "service": "Tax",
+            "usage_type": "CAN1-PaidEventsAnalyzed",
+            "cost": 0.05
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-PaidEventsAnalyzed-Bytes",
+            "cost": 0.05
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EUC1-PaidEventsAnalyzed",
+            "cost": 0.05
+        },
+        {
+            "service": "Tax",
+            "usage_type": "USW1-PaidEventsAnalyzed",
+            "cost": 0.05
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APN1-PaidEventsAnalyzed",
+            "cost": 0.0495693928
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APN3-PaidEventsAnalyzed",
+            "cost": 0.0491692
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "EUC1-PaidEventsAnalyzed",
+            "cost": 0.048034258
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APS1-PaidEventsAnalyzed",
+            "cost": 0.046717048
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "CAN1-PaidEventsAnalyzed",
+            "cost": 0.046610144
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "APS3-PaidEventsAnalyzed",
+            "cost": 0.044477708
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "USW1-PaidEventsAnalyzed",
+            "cost": 0.044196504
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "USW2-PaidEventsAnalyzed",
+            "cost": 0.04100532
+        },
+        {
+            "service": "Amazon GuardDuty",
+            "usage_type": "EU-PaidEventsAnalyzed-Bytes",
+            "cost": 0.0404833378
+        },
+        {
+            "service": "Tax",
+            "usage_type": "USW2-PaidEventsAnalyzed",
+            "cost": 0.04
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-DataTransfer-Out-Bytes",
+            "cost": 0.039593555
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-USE1-AWS-Out-Bytes",
+            "cost": 0.0390051295
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EUC1-EBS:SnapshotUsage",
+            "cost": 0.0382974869
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-DataTransfer-Regional-Bytes",
+            "cost": 0.0306663691
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-AWSSecretsManager-Secrets",
+            "cost": 0.03
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "EU-Requests-Tier2",
+            "cost": 0.028143972
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "APN1-CW:Requests",
+            "cost": 0.021746
+        },
+        {
+            "service": "AWS Secrets Manager",
+            "usage_type": "EU-AWSSecretsManager-Secrets",
+            "cost": 0.0214193568
+        },
+        {
+            "service": "Tax",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 0.02
+        },
+        {
+            "service": "Amazon OpenSearch Service",
+            "usage_type": "EU-DataTransfer-Out-Bytes",
+            "cost": 0.0196428656
+        },
+        {
+            "service": "Amazon Simple Storage Service",
+            "usage_type": "Requests-Tier1",
+            "cost": 0.0185256
+        },
+        {
+            "service": "AmazonCloudWatch",
+            "usage_type": "EU-TimedStorage-ByteHrs",
+            "cost": 0.0143414204
+        },
+        {
+            "service": "Amazon Elastic Load Balancing",
+            "usage_type": "EU-LCUUsage",
+            "cost": 0.0130625903
+        },
+        {
+            "service": "EC2 - Other",
+            "usage_type": "EU-USE1-AWS-Out-Bytes",
+            "cost": 0.0124208528
+        }
+    ],
+    "global_findings": {
+        "eu-west-1": {
+            "compute_ec2": {
+                "instances": [
+                    {
+                        "ID": "i-448d76a2",
+                        "State": "stopped",
+                        "Type": "t3.medium",
+                        "LaunchTime": "2020-01-31",
+                        "Name": "other-deploy"
+                    },
+                    {
+                        "ID": "i-01ec664df569bbbf0",
+                        "State": "running",
+                        "Type": "t3.small",
+                        "LaunchTime": "2025-07-30",
+                        "Name": "other-dev"
+                    },
+                    {
+                        "ID": "i-014b1dc4768047bda",
+                        "State": "running",
+                        "Type": "m5.large",
+                        "LaunchTime": "2025-07-30",
+                        "Name": "other-bolt21"
+                    },
+                    {
+                        "ID": "i-029730d6794b42a0f",
+                        "State": "stopped",
+                        "Type": "t3.small",
+                        "LaunchTime": "2021-11-10",
+                        "Name": "perf-test"
+                    },
+                    {
+                        "ID": "i-06d87aa057030cb5f",
+                        "State": "stopped",
+                        "Type": "t3.small",
+                        "LaunchTime": "2025-05-15",
+                        "Name": "other-services1"
+                    },
+                    {
+                        "ID": "i-02ea6469d672f627f",
+                        "State": "stopped",
+                        "Type": "t3.small",
+                        "LaunchTime": "2021-11-19",
+                        "Name": "other-kraken1"
+                    },
+                    {
+                        "ID": "i-0cc44aa009c735541",
+                        "State": "stopped",
+                        "Type": "t3.micro",
+                        "LaunchTime": "2020-07-14",
+                        "Name": "other-externals"
+                    },
+                    {
+                        "ID": "i-081a9cbb022acb82c",
+                        "State": "running",
+                        "Type": "t3.medium",
+                        "LaunchTime": "2025-07-30",
+                        "Name": "other-docker0"
+                    },
+                    {
+                        "ID": "i-0c59871b4bda669a5",
+                        "State": "stopped",
+                        "Type": "t3.small",
+                        "LaunchTime": "2021-11-18",
+                        "Name": "other-dev2"
+                    },
+                    {
+                        "ID": "i-09280fe56873e2985",
+                        "State": "running",
+                        "Type": "m5.large",
+                        "LaunchTime": "2025-07-24",
+                        "Name": "other-bolt20"
+                    },
+                    {
+                        "ID": "i-09c1109c96db76d30",
+                        "State": "running",
+                        "Type": "t3.small",
+                        "LaunchTime": "2025-09-11",
+                        "Name": "other-services0"
+                    },
+                    {
+                        "ID": "i-0971ef5ff97e00eea",
+                        "State": "stopped",
+                        "Type": "t3.small",
+                        "LaunchTime": "2020-07-08",
+                        "Name": "other-dev0"
+                    },
+                    {
+                        "ID": "i-0f55cdd96ff57ed46",
+                        "State": "stopped",
+                        "Type": "t3.small",
+                        "LaunchTime": "2025-05-15",
+                        "Name": "other-kraken0"
+                    },
+                    {
+                        "ID": "i-0a45bd23da64dc691",
+                        "State": "stopped",
+                        "Type": "t2.medium",
+                        "LaunchTime": "2023-05-29",
+                        "Name": "EC2-REQ-APP-03-29-22"
+                    },
+                    {
+                        "ID": "i-0c3703abc16cbd064",
+                        "State": "running",
+                        "Type": "t2.medium",
+                        "LaunchTime": "2026-03-09",
+                        "Name": "boltrestored"
+                    }
+                ],
+                "snapshots": [
+                    {
+                        "ID": "snap-0c745aef9551cfe2c",
+                        "Size": 100,
+                        "StartTime": "2021-05-19",
+                        "Orphaned": true
+                    },
+                    {
+                        "ID": "snap-048121dff0551e159",
+                        "Size": 50,
+                        "StartTime": "2021-11-15",
+                        "Orphaned": true
+                    }
+                ],
+                "asgs": [
+                    {
+                        "Name": "ecs-dev-autoscaling-group",
+                        "Desired": 0,
+                        "Min": 0,
+                        "Max": 0
+                    },
+                    {
+                        "Name": "ecs-live-autoscaling-group",
+                        "Desired": 0,
+                        "Min": 0,
+                        "Max": 0
+                    }
+                ]
+            },
+            "storage_ec2_other": {
+                "unattached_volumes": [
+                    {
+                        "ID": "vol-0fbb2b0f40e84fcc6",
+                        "SizeGB": 80,
+                        "Type": "gp2",
+                        "Zone": "eu-west-1c",
+                        "Issue": "Unattached EBS Volume",
+                        "Orphaned": true
+                    },
+                    {
+                        "ID": "vol-056e5628fe032cdfe",
+                        "SizeGB": 50,
+                        "Type": "gp2",
+                        "Zone": "eu-west-1b",
+                        "Issue": "Unattached EBS Volume",
+                        "Orphaned": true
+                    },
+                    {
+                        "ID": "vol-0990df605cb98a13f",
+                        "SizeGB": 50,
+                        "Type": "gp2",
+                        "Zone": "eu-west-1b",
+                        "Issue": "Unattached EBS Volume",
+                        "Orphaned": true
+                    },
+                    {
+                        "ID": "vol-0d53f743ec58205d0",
+                        "SizeGB": 50,
+                        "Type": "gp2",
+                        "Zone": "eu-west-1a",
+                        "Issue": "Unattached EBS Volume",
+                        "Orphaned": true
+                    },
+                    {
+                        "ID": "vol-0e0dbbdcbc5a1462a",
+                        "SizeGB": 250,
+                        "Type": "gp2",
+                        "Zone": "eu-west-1b",
+                        "Issue": "Unattached EBS Volume",
+                        "Orphaned": true
+                    }
+                ],
+                "orphaned_ips": []
+            },
+            "infrastructure": {
+                "S3": [],
+                "VPC_NAT": [],
+                "EIP": []
+            },
+            "db_and_network": {
+                "RDS": [],
+                "ELB": [
+                    {
+                        "ID": "other-deploy",
+                        "Name": "other-deploy",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/other-deploy/514062800323fa8b",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "bolt-nginx-a0",
+                        "Name": "bolt-nginx-a0",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/bolt-nginx-a0/625847a5e98e394f",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "ecs-live-load-balancer",
+                        "Name": "ecs-live-load-balancer",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/ecs-live-load-balancer/b3f60fe1ed480552",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "ecs-dev-load-balancer",
+                        "Name": "ecs-dev-load-balancer",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/ecs-dev-load-balancer/04c74e9647ad4e64",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "other-dev",
+                        "Name": "other-dev",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/other-dev/74feb97db072809f",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "other-services-a",
+                        "Name": "other-services-a",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/other-services-a/c502b5c707e8da35",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "other-docker",
+                        "Name": "other-docker",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/other-docker/2262bf85fa5b5e97",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "other-kraken",
+                        "Name": "other-kraken",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/other-kraken/2510a509c1995002",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    },
+                    {
+                        "ID": "other-dev2",
+                        "Name": "other-dev2",
+                        "Arn": "arn:aws:elasticloadbalancing:eu-west-1:523937681572:loadbalancer/app/other-dev2/d7a932372cec3054",
+                        "Type": "application",
+                        "Region": "eu-west-1",
+                        "Issue": "Zero Traffic Detected (14 days)",
+                        "Savings": "$20+/mo (Base hourly charge)"
+                    }
+                ]
+            },
+            "compute_clusters": null
+        }
+    }
+}

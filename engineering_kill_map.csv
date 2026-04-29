@@ -1,0 +1,17 @@
+Service,Region,Resource_ID,Status,Action
+compute_ec2 (snapshots),eu-west-1,snap-0c745aef9551cfe2c,Orphaned,DELETE/RELEASE
+compute_ec2 (snapshots),eu-west-1,snap-048121dff0551e159,Orphaned,DELETE/RELEASE
+storage_ec2_other (unattached_volumes),eu-west-1,vol-0fbb2b0f40e84fcc6,Orphaned,DELETE/RELEASE
+storage_ec2_other (unattached_volumes),eu-west-1,vol-056e5628fe032cdfe,Orphaned,DELETE/RELEASE
+storage_ec2_other (unattached_volumes),eu-west-1,vol-0990df605cb98a13f,Orphaned,DELETE/RELEASE
+storage_ec2_other (unattached_volumes),eu-west-1,vol-0d53f743ec58205d0,Orphaned,DELETE/RELEASE
+storage_ec2_other (unattached_volumes),eu-west-1,vol-0e0dbbdcbc5a1462a,Orphaned,DELETE/RELEASE
+db_and_network (ELB),eu-west-1,other-deploy,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,bolt-nginx-a0,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,ecs-live-load-balancer,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,ecs-dev-load-balancer,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,other-dev,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,other-services-a,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,other-docker,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,other-kraken,Zero Traffic Detected (14 days),DELETE/RELEASE
+db_and_network (ELB),eu-west-1,other-dev2,Zero Traffic Detected (14 days),DELETE/RELEASE
